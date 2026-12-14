@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#16a34a" />
+    <meta name="description" content="DaGoFit: organiza tus rutinas de ejercicio." />
+    <title>DaGoFit</title>
+    <script>
+      // Aplica el tema antes de pintar la página para evitar un destello claro.
+      // Debe coincidir con getInitialTheme() en src/hooks/useTheme.ts.
+      (function () {
+        var theme;
+        try {
+          theme = JSON.parse(localStorage.getItem('dagofit.theme'));
+        } catch (e) {}
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

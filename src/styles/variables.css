@@ -1,0 +1,89 @@
+/* Tokens de diseño de DaGoFit. Cambiar aquí afecta a toda la app. */
+:root {
+  /* Marca */
+  --color-primary: #16a34a;
+  --color-primary-hover: #15803d;
+  --color-primary-soft: #dcfce7;
+  --color-primary-text: #166534;
+
+  /* Neutros */
+  --color-bg: #f6f7f8;
+  --color-surface: #ffffff;
+  --color-border: #e5e7eb;
+  --color-border-strong: #d1d5db;
+  --color-text: #111827;
+  --color-text-muted: #6b7280;
+  --color-placeholder: #9ca3af;
+  --color-hover: #f3f4f6;
+  --color-overlay: rgb(17 24 39 / 0.45);
+
+  /* Estados */
+  --color-danger: #dc2626;
+  --color-danger-hover: #b91c1c;
+  --color-danger-soft: #fef2f2;
+
+  /* Tipografía */
+  --font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.5rem;
+
+  /* Espaciado */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+
+  /* Formas */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --shadow-sm: 0 1px 2px rgb(16 24 40 / 0.05);
+  --shadow-lg: 0 20px 40px rgb(16 24 40 / 0.18);
+  --focus-ring: 0 0 0 3px rgb(22 163 74 / 0.3);
+
+  /* Etapas del temporizador */
+  --stage-preparation: #eab308;
+  --stage-work: #16a34a;
+  --stage-rest: #2563eb;
+  --stage-cycle-rest: #7c3aed;
+
+  --container-width: 960px;
+  --header-height: 60px;
+
+  color-scheme: light;
+}
+
+/* Modo nocturno: solo se redefinen los colores; el resto de estilos no cambia. */
+:root[data-theme='dark'] {
+  --color-primary-soft: rgb(34 197 94 / 0.14);
+  --color-primary-text: #4ade80;
+
+  --color-bg: #0f1115;
+  --color-surface: #181b21;
+  --color-border: #2a2e36;
+  --color-border-strong: #3a3f49;
+  --color-text: #e8eaed;
+  --color-text-muted: #9aa1ac;
+  --color-placeholder: #6b7280;
+  --color-hover: #22262d;
+  --color-overlay: rgb(0 0 0 / 0.6);
+
+  --color-danger: #ef4444;
+  --color-danger-hover: #dc2626;
+  --color-danger-soft: rgb(239 68 68 / 0.12);
+
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.3);
+  --shadow-lg: 0 20px 40px rgb(0 0 0 / 0.5);
+  --focus-ring: 0 0 0 3px rgb(34 197 94 / 0.35);
+
+  --stage-preparation: #facc15;
+  --stage-work: #22c55e;
+  --stage-rest: #3b82f6;
+  --stage-cycle-rest: #8b5cf6;
+
+  color-scheme: dark;
+}
